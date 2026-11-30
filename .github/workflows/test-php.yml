@@ -27,9 +27,6 @@ on:
       upload-codecov:
         required: true
         type: boolean
-      upload-codeclimate:
-        required: true
-        type: boolean
       upload-coveralls:
         required: true
         type: boolean
@@ -53,8 +50,6 @@ on:
         type: string
         default: ''
     secrets:
-      ENV_CODECLIMATE_API_KEY:
-        required: true
       ENV_CODECOV_TOKEN:
         required: true
       ENV_STRYKER_DASHBOARD_API_KEY:
@@ -221,16 +216,6 @@ jobs:
           disable_file_fixes: true
         env:
           CODECOV_TOKEN: "${{ secrets.ENV_CODECOV_TOKEN }}"
-
-      - name: "Upload coverage to Codeclimate"
-        uses: "paambaati/codeclimate-action@v9.0.0"
-        if: ${{ inputs.upload-codeclimate == true && !cancelled() }}
-        continue-on-error: true
-        env:
-          CC_TEST_REPORTER_ID: "${{ secrets.ENV_CODECLIMATE_API_KEY }}"
-        with:
-          coverageLocations: ".build/coverage/clover.xml:clover"
-          debug: false
 
       - name: "Upload coverage to Coveralls"
         uses: "coverallsapp/github-action@v2.3.8"
