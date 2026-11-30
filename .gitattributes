@@ -68,7 +68,6 @@
 /.*                       export-ignore
 .github/CODEOWNERS        export-ignore text eol=lf
 .browserslistrc           export-ignore text eol=lf
-.codeclimate.yml          export-ignore text eol=lf
 .editorconfig             export-ignore text eol=lf
 .eslintignore             export-ignore text eol=lf
 .eslintrc.json            export-ignore text eol=lf
