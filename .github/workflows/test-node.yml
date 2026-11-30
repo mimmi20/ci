@@ -18,9 +18,6 @@ on:
       upload-codecov:
         required: true
         type: boolean
-      upload-codeclimate:
-        required: true
-        type: boolean
       upload-coveralls:
         required: true
         type: boolean
@@ -43,8 +40,6 @@ on:
         required: true
         type: boolean
     secrets:
-      ENV_CODECLIMATE_API_KEY:
-        required: true
       ENV_CODECOV_TOKEN:
         required: true
       ENV_STRYKER_DASHBOARD_API_KEY:
@@ -151,16 +146,6 @@ jobs:
         env:
           CODECOV_TOKEN: "${{ secrets.ENV_CODECOV_TOKEN }}"
 
-      - name: "Upload coverage to Codeclimate"
-        uses: "paambaati/codeclimate-action@v9.0.0"
-        if: inputs.upload-codeclimate == true
-        continue-on-error: true
-        env:
-          CC_TEST_REPORTER_ID: "${{ secrets.ENV_CODECLIMATE_API_KEY }}"
-        with:
-          coverageLocations: ".reports/clover.xml:clover"
-          debug: false
-
       - name: "Upload coverage to Coveralls"
         uses: "coverallsapp/github-action@v2.3.8"
         if: inputs.upload-coveralls == true
@@ -249,16 +234,6 @@ jobs:
 #          disable_search: true
 #        env:
 #          CODECOV_TOKEN: "${{ secrets.ENV_CODECOV_TOKEN }}"
-
-      - name: "Upload coverage to Codeclimate"
-        uses: "paambaati/codeclimate-action@v9.0.0"
-        if: inputs.upload-codeclimate == true
-        continue-on-error: true
-        env:
-          CC_TEST_REPORTER_ID: "${{ secrets.ENV_CODECLIMATE_API_KEY }}"
-        with:
-          coverageLocations: ".reports/clover.xml:clover"
-          debug: false
 
       - name: "Upload coverage to Coveralls"
         uses: "coverallsapp/github-action@v2.3.8"
