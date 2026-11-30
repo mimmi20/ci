@@ -43,7 +43,7 @@ updates:
       - dependency-name: "mimmi20/ci/.github/workflows/lock-issues.yml"
       - dependency-name: "mimmi20/ci/.github/workflows/reaction-comments.yml"
       - dependency-name: "mimmi20/ci/.github/workflows/draft-release.yml"
-      - dependency-name: "release-drafter/release-drafter"
+      #- dependency-name: "release-drafter/release-drafter"
 
     # Disable rebasing for all pull requests
     rebase-strategy: "disabled"
@@ -88,7 +88,7 @@ updates:
       - dependency-name: "mimmi20/ci/.github/workflows/lock-issues.yml"
       - dependency-name: "mimmi20/ci/.github/workflows/reaction-comments.yml"
       - dependency-name: "mimmi20/ci/.github/workflows/draft-release.yml"
-      - dependency-name: "release-drafter/release-drafter"
+      #- dependency-name: "release-drafter/release-drafter"
 
     # Disable rebasing for all pull requests
     rebase-strategy: "disabled"
@@ -133,7 +133,7 @@ updates:
       - dependency-name: "mimmi20/ci/.github/workflows/lock-issues.yml"
       - dependency-name: "mimmi20/ci/.github/workflows/reaction-comments.yml"
       - dependency-name: "mimmi20/ci/.github/workflows/draft-release.yml"
-      - dependency-name: "release-drafter/release-drafter"
+      #- dependency-name: "release-drafter/release-drafter"
 
     # Disable rebasing for all pull requests
     rebase-strategy: "disabled"
@@ -178,7 +178,7 @@ updates:
       - dependency-name: "mimmi20/ci/.github/workflows/lock-issues.yml"
       - dependency-name: "mimmi20/ci/.github/workflows/reaction-comments.yml"
       - dependency-name: "mimmi20/ci/.github/workflows/draft-release.yml"
-      - dependency-name: "release-drafter/release-drafter"
+      #- dependency-name: "release-drafter/release-drafter"
 
     # Disable rebasing for all pull requests
     rebase-strategy: "disabled"
