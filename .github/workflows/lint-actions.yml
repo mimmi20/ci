@@ -76,7 +76,7 @@ jobs:
 
       - name: "Check workflow files"
         id: "actionlint"
-        uses: "raven-actions/actionlint@v2.2.0"
+        uses: "raven-actions/actionlint@v2.3.0"
         with:
           matcher: true
           cache: true
