@@ -38,7 +38,6 @@ jobs:
           - "ubuntu-latest"
 
         php-version:
-          - "8.6"
           - "8.7"
 
         dependencies:
