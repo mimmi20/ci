@@ -70,6 +70,8 @@ jobs:
           - "26.11"
           - "26.12"
           - "26.13"
+          - "26.14"
+          - "26.15"
 
     steps:
       - name: "Checkout"
@@ -105,6 +107,7 @@ jobs:
         uses: "actions/setup-node@v7.2.0"
         with:
           node-version: "${{ matrix.node-version }}"
+          package-manager-cache: false # Disable automatic npm caching if not required
 
       - name: "install dependencies"
         run: "npm install"
@@ -143,6 +146,8 @@ jobs:
           - "26.11"
           - "26.12"
           - "26.13"
+          - "26.14"
+          - "26.15"
 
     steps:
       - name: "Checkout"
@@ -178,6 +183,7 @@ jobs:
         uses: "actions/setup-node@v7.2.0"
         with:
           node-version: "${{ matrix.node-version }}"
+          package-manager-cache: false # Disable automatic npm caching if not required
 
       - name: "install dependencies"
         run: "npm install"
@@ -216,6 +222,8 @@ jobs:
           - "26.11"
           - "26.12"
           - "26.13"
+          - "26.14"
+          - "26.15"
 
     steps:
       - name: "Checkout"
@@ -251,6 +259,7 @@ jobs:
         uses: "actions/setup-node@v7.2.0"
         with:
           node-version: "${{ matrix.node-version }}"
+          package-manager-cache: false # Disable automatic npm caching if not required
 
       - name: "install dependencies"
         run: "npm install"
@@ -289,6 +298,8 @@ jobs:
           - "26.11"
           - "26.12"
           - "26.13"
+          - "26.14"
+          - "26.15"
 
     steps:
       - name: "Checkout"
@@ -324,6 +335,7 @@ jobs:
         uses: "actions/setup-node@v7.2.0"
         with:
           node-version: "${{ matrix.node-version }}"
+          package-manager-cache: false # Disable automatic npm caching if not required
 
       - name: "install dependencies"
         run: "npm install"
